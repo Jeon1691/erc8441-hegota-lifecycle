@@ -28,7 +28,7 @@ Only a holder of `spending_sk` can compute `sk_i`, so only the recipient can der
 
 ## Run it
 
-Needs Node 22+, Go 1.24+ and git.
+Needs Node 23.6+ (runs the .ts directly), Go 1.24+ and git.
 
 ```
 npm ci
