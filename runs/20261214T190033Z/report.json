@@ -1,0 +1,370 @@
+{
+  "ok": true,
+  "runId": "20261214T190033Z",
+  "chainId": 705632405,
+  "template": "0xfe06cb4e97161d546c800b9e1bf006709d041a7d",
+  "leanSeedDomain": "ERC-8441/scheme-3/stealth-leanSPHINCS-seed/v1",
+  "results": [
+    {
+      "index": 0,
+      "stealthAddress": "0xbcfFcD8Cfd3C38f7C39d189A5e66926366316502",
+      "code": "0xef0101fe06cb4e97161d546c800b9e1bf006709d041a7d",
+      "codeIsEcdsaDisabledDelegation": true,
+      "codeMatchesTemplate": true,
+      "slot0": "0x9c41e9d08ee1c3e3873a4aebdd61504ac9aa827bebcf443e9cd49a2dec8a7a45",
+      "keccakPkFromRecipientSeed": "0x9c41e9d08ee1c3e3873a4aebdd61504ac9aa827bebcf443e9cd49a2dec8a7a45",
+      "slot0MatchesRecipientDerivedKey": true,
+      "frameReceipts": [
+        {
+          "tx": "0x0e1953de704d025c51ddae18ce9b8cd4d3d7ee96368d3140e941c07725a4d262",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xbcffcd8cfd3c38f7c39d189a5e66926366316502"
+        },
+        {
+          "tx": "0xf8f6bd078283af259f0e0602044e06b81b53d0bcc944fc4a873da8d33f4aff80",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xbcffcd8cfd3c38f7c39d189a5e66926366316502"
+        }
+      ],
+      "ecdsaAfterMigration": {
+        "rpcReturnedHash": true,
+        "tx": "0x9443a0733ebd6ce0a95f1e34481f7e8d5865ac4af344eab5e19b6e70db226241",
+        "nonceBefore": 4,
+        "nonceAfter": 4,
+        "seenOnChainOrPool": false,
+        "accepted": false
+      },
+      "sink": "0xE3B10c4Cdd5E021bAa92787D0EFb1683C7724B44",
+      "sinkBalanceWei": "193088129735110648",
+      "stealthBalanceWei": "5779663996017168"
+    },
+    {
+      "index": 1,
+      "stealthAddress": "0xbb20bE4C00277cBa8c30A957E36f8E7f5fecF8BE",
+      "code": "0xef0101fe06cb4e97161d546c800b9e1bf006709d041a7d",
+      "codeIsEcdsaDisabledDelegation": true,
+      "codeMatchesTemplate": true,
+      "slot0": "0x5a85c03cbd530623e9bec2a2ce646c1087e7929b0201b1c4f0df6951f6a2347d",
+      "keccakPkFromRecipientSeed": "0x5a85c03cbd530623e9bec2a2ce646c1087e7929b0201b1c4f0df6951f6a2347d",
+      "slot0MatchesRecipientDerivedKey": true,
+      "frameReceipts": [
+        {
+          "tx": "0x133eccc1d9c4fd4f8db1da4862e936a73aa7e9cf11bcaa22f77d9ddfb3b2612b",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xbb20be4c00277cba8c30a957e36f8e7f5fecf8be"
+        },
+        {
+          "tx": "0x7a551a123b7556f3c643126bdebfb980f1a11e7fb99f3721948f168c722d155b",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xbb20be4c00277cba8c30a957e36f8e7f5fecf8be"
+        }
+      ],
+      "ecdsaAfterMigration": {
+        "rpcReturnedHash": true,
+        "tx": "0x1ca8843e384a04f315eb6ae8671b25eb45431ed4c6fc7d07c4aba0c3a9e4d308",
+        "nonceBefore": 4,
+        "nonceAfter": 4,
+        "seenOnChainOrPool": false,
+        "accepted": false
+      },
+      "sink": "0x4d39B6655eF0090e5299C4C40eC76BC6DcF6Fdc6",
+      "sinkBalanceWei": "193088130987967668",
+      "stealthBalanceWei": "5779663996017168"
+    },
+    {
+      "index": 2,
+      "stealthAddress": "0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03",
+      "code": "0xef0101fe06cb4e97161d546c800b9e1bf006709d041a7d",
+      "codeIsEcdsaDisabledDelegation": true,
+      "codeMatchesTemplate": true,
+      "slot0": "0x3879afc6db5299feaeaf1b4527ddead8290c5965f6f2b2446113304641f9d1ca",
+      "keccakPkFromRecipientSeed": "0x3879afc6db5299feaeaf1b4527ddead8290c5965f6f2b2446113304641f9d1ca",
+      "slot0MatchesRecipientDerivedKey": true,
+      "frameReceipts": [
+        {
+          "tx": "0x56f0c22512c941bdd31c2771fe9b7f9efa324889c570a6ca3a312d395b79861c",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xf174fab890ba1b9e71e939c7dd8b3206a5ab5f03"
+        },
+        {
+          "tx": "0x4a94ae0c1497e3375a3de1caf3e83deb03fd712ad9bb398b2265ec146e10819e",
+          "topLevelStatusField": "0x1",
+          "frames": [
+            {
+              "status": "0x1",
+              "gasUsed": 21300
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 5293
+            },
+            {
+              "status": "0x1",
+              "gasUsed": 3000
+            }
+          ],
+          "payer": "0xf174fab890ba1b9e71e939c7dd8b3206a5ab5f03"
+        }
+      ],
+      "ecdsaAfterMigration": {
+        "rpcReturnedHash": true,
+        "tx": "0x049c0e4b3d955477a8761ce38b8839b816ebf06b76ad7a1ca9ba7bd57669d696",
+        "nonceBefore": 4,
+        "nonceAfter": 4,
+        "seenOnChainOrPool": false,
+        "accepted": false
+      },
+      "sink": "0x9004bdbC8D9d78220188bcB426e860c90bFF26BC",
+      "sinkBalanceWei": "193088129377228812",
+      "stealthBalanceWei": "5779663996017168"
+    }
+  ],
+  "steps": [
+    {
+      "id": "register",
+      "actor": "recipient",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0xf1e5e83fd7eb7db2739082961c6014d601d754759eeec00b70b45ed0c37c2c60",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xf1e5e83fd7eb7db2739082961c6014d601d754759eeec00b70b45ed0c37c2c60",
+      "type": "eip1559",
+      "gasUsed": 539007,
+      "block": 2295,
+      "note": "ERC-6538 registerKeys(3, meta-address)"
+    },
+    {
+      "id": "pay-0",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2296,
+      "note": "ETH to fresh stealth address 0"
+    },
+    {
+      "id": "announce-0",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2297,
+      "note": "ERC-5564 announce(3, ...)"
+    },
+    {
+      "id": "pay-1",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2298,
+      "note": "ETH to fresh stealth address 1"
+    },
+    {
+      "id": "announce-1",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2299,
+      "note": "ERC-5564 announce(3, ...)"
+    },
+    {
+      "id": "pay-2",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2300,
+      "note": "ETH to fresh stealth address 2"
+    },
+    {
+      "id": "announce-2",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2301,
+      "note": "ERC-5564 announce(3, ...)"
+    },
+    {
+      "id": "migrate-0",
+      "actor": "recipient (stealth address 0)",
+      "auth": "secp256k1 (ECDSA), EIP-7702 auth + SETSELFDELEGATE, the last ECDSA act of this address",
+      "tx": "0x85d5f0fd03d8121f130fd08b22b2de6467d0e2326a63710a04f684f39953051f",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x85d5f0fd03d8121f130fd08b22b2de6467d0e2326a63710a04f684f39953051f",
+      "type": "0x4",
+      "gasUsed": 178040,
+      "block": 2302,
+      "note": "status 0x1"
+    },
+    {
+      "id": "frame-0-0",
+      "actor": "recipient (stealth address 0)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3)",
+      "tx": "0x0e1953de704d025c51ddae18ce9b8cd4d3d7ee96368d3140e941c07725a4d262",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x0e1953de704d025c51ddae18ce9b8cd4d3d7ee96368d3140e941c07725a4d262",
+      "type": "0x6",
+      "gasUsed": 385184,
+      "block": 2303,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    },
+    {
+      "id": "sweep-0",
+      "actor": "recipient (stealth address 0)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3), balance to the recipient sink",
+      "tx": "0xf8f6bd078283af259f0e0602044e06b81b53d0bcc944fc4a873da8d33f4aff80",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xf8f6bd078283af259f0e0602044e06b81b53d0bcc944fc4a873da8d33f4aff80",
+      "type": "0x6",
+      "gasUsed": 568976,
+      "block": 2304,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    },
+    {
+      "id": "migrate-1",
+      "actor": "recipient (stealth address 1)",
+      "auth": "secp256k1 (ECDSA), EIP-7702 auth + SETSELFDELEGATE, the last ECDSA act of this address",
+      "tx": "0xebf57c0bf48f1690b5a24dcc7bad2b65137acc3050f809622ee0cb0b7e7d6acc",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xebf57c0bf48f1690b5a24dcc7bad2b65137acc3050f809622ee0cb0b7e7d6acc",
+      "type": "0x4",
+      "gasUsed": 178040,
+      "block": 2305,
+      "note": "status 0x1"
+    },
+    {
+      "id": "frame-1-0",
+      "actor": "recipient (stealth address 1)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3)",
+      "tx": "0x133eccc1d9c4fd4f8db1da4862e936a73aa7e9cf11bcaa22f77d9ddfb3b2612b",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x133eccc1d9c4fd4f8db1da4862e936a73aa7e9cf11bcaa22f77d9ddfb3b2612b",
+      "type": "0x6",
+      "gasUsed": 385184,
+      "block": 2306,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    },
+    {
+      "id": "sweep-1",
+      "actor": "recipient (stealth address 1)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3), balance to the recipient sink",
+      "tx": "0x7a551a123b7556f3c643126bdebfb980f1a11e7fb99f3721948f168c722d155b",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x7a551a123b7556f3c643126bdebfb980f1a11e7fb99f3721948f168c722d155b",
+      "type": "0x6",
+      "gasUsed": 568976,
+      "block": 2307,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    },
+    {
+      "id": "migrate-2",
+      "actor": "recipient (stealth address 2)",
+      "auth": "secp256k1 (ECDSA), EIP-7702 auth + SETSELFDELEGATE, the last ECDSA act of this address",
+      "tx": "0xcbc4e1314e2b431248ab7405561af9349248c669a3f31064a52a32338d361571",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xcbc4e1314e2b431248ab7405561af9349248c669a3f31064a52a32338d361571",
+      "type": "0x4",
+      "gasUsed": 178040,
+      "block": 2308,
+      "note": "status 0x1"
+    },
+    {
+      "id": "frame-2-0",
+      "actor": "recipient (stealth address 2)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3)",
+      "tx": "0x56f0c22512c941bdd31c2771fe9b7f9efa324889c570a6ca3a312d395b79861c",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x56f0c22512c941bdd31c2771fe9b7f9efa324889c570a6ca3a312d395b79861c",
+      "type": "0x6",
+      "gasUsed": 385184,
+      "block": 2309,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    },
+    {
+      "id": "sweep-2",
+      "actor": "recipient (stealth address 2)",
+      "auth": "leanSPHINCS PROOF frame (0x81a3), balance to the recipient sink",
+      "tx": "0x4a94ae0c1497e3375a3de1caf3e83deb03fd712ad9bb398b2265ec146e10819e",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x4a94ae0c1497e3375a3de1caf3e83deb03fd712ad9bb398b2265ec146e10819e",
+      "type": "0x6",
+      "gasUsed": 568976,
+      "block": 2310,
+      "note": "frames 0x1,0x1,0x1, top-level status field 0x1"
+    }
+  ]
+}

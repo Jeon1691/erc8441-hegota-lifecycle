@@ -1,0 +1,29 @@
+time="2026-12-14T20:03:13+01:00" level=info msg="starting spamoor" buildtime= version=git-
+time="2026-12-14T20:03:13+01:00" level=info msg="initialized client pool with 1 clients (chain id: 705632405)" module=clientpool
+time="2026-12-14T20:03:13+01:00" level=info msg="client check completed (1 good clients, 0 bad clients)" module=clientpool
+time="2026-12-14T20:03:13+01:00" level=info msg="initialized block stats from latest block: gasLimit=200000000 baseFee=7 amsterdamFeeModel=true"
+time="2026-12-14T20:03:13+01:00" level=info msg="initialized root wallet (addr: 0xE7dF5655d9558a5f3fEb6Cd2FF7843370C558749 balance: 3 ETH, nonce: 2)"
+time="2026-12-14T20:03:13+01:00" level=info msg="processed block 2307:  37 total tx, 0 tx confirmed from 0 wallets (221.677231ms, 38.359µs)"
+time="2026-12-14T20:03:14+01:00" level=debug msg="initialized child wallet    0 (addr: 0x8146A8049d9ED27Fa818169738C104ACe0A36b96, balance: 3 ETH, nonce: 0)" module=walletpool
+time="2026-12-14T20:03:14+01:00" level=info msg="initialized 1 child wallets" module=walletpool
+time="2026-12-14T20:03:14+01:00" level=info msg="detected frame transaction support: extensions 8141, recent roots false"
+time="2026-12-14T20:03:14+01:00" level=info msg="detected frame transaction extensions: 8141" scenario=frametx-lean
+time="2026-12-14T20:03:14+01:00" level=info msg="using canonical CREATE2 factory at 0x4e59b44847b379578588920cA78FbF26c0B4956C" module=txpool
+time="2026-12-14T20:03:14+01:00" level=info msg="using existing account template at 0xfE06cB4E97161D546c800b9e1bF006709d041A7D" scenario=frametx-lean
+time="2026-12-14T20:03:14+01:00" level=info msg="using existing migrator at 0x9479CAdf9930A3dE524601A1017Ac060c221aCf3" scenario=frametx-lean
+time="2026-12-14T20:03:14+01:00" level=info msg="deriving 1 leanSPHINCS keys" scenario=frametx-lean
+time="2026-12-14T20:03:26+01:00" level=info msg="slot duration changed to 12s (slot 2317)" module=txpool
+time="2026-12-14T20:03:26+01:00" level=info msg="processed block 2308:  38 total tx, 1 tx confirmed from 1 wallets (120.775019ms, 202.164µs)"
+time="2026-12-14T20:03:26+01:00" level=info msg="migrated EOA to a post-quantum account" account=0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03 owner=0x8146A8049d9ED27Fa818169738C104ACe0A36b96 scenario=frametx-lean tx=0xcbc4e1314e2b431248ab7405561af9349248c669a3f31064a52a32338d361571
+time="2026-12-14T20:03:27+01:00" level=info msg="1 post-quantum accounts ready (migrate)" scenario=frametx-lean
+time="2026-12-14T20:03:27+01:00" level=info msg="Timeout set to 6m0s" scenario=frametx-lean
+time="2026-12-14T20:03:27+01:00" level=info msg="scenario will timeout after 6m0s" scenario=frametx-lean
+time="2026-12-14T20:03:27+01:00" level=debug msg="sent frame tx #     1: 0x56f0c22512c941bdd31c2771fe9b7f9efa324889c570a6ca3a312d395b79861c" account=0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03 nonce=2 rpc=rpc.hegota-devnet-0 scenario=frametx-lean
+time="2026-12-14T20:03:39+01:00" level=info msg="processed block 2309:  35 total tx, 1 tx confirmed from 1 wallets (127.887564ms, 53.405µs)"
+time="2026-12-14T20:03:39+01:00" level=info msg="block 2309: submitted=1, pending=0, confirmed=1, throughput: 5B=1.00 tx/B, 20B=1.00 tx/B, 60B=1.00 tx/B" scenario=frametx-lean wallets=1
+time="2026-12-14T20:03:39+01:00" level=debug msg=" frame tx 1 (transfer) confirmed in block #2309. payer: 0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03, frames: ok,ok,ok, exec gas: 29593, state gas: 0, total fee: 385184 gwei" rpc=rpc.hegota-devnet-0 scenario=frametx-lean
+time="2026-12-14T20:03:39+01:00" level=info msg="frame receipt check: 1 transactions verified, 0 mismatched, 0 without frame receipts" scenario=frametx-lean
+time="2026-12-14T20:03:39+01:00" level=info msg="Reusing skipped nonce 3 for wallet 0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03"
+time="2026-12-14T20:03:51+01:00" level=info msg="processed block 2310:  36 total tx, 1 tx confirmed from 1 wallets (118.430678ms, 44.775µs)"
+time="2026-12-14T20:03:51+01:00" level=info msg="swept account with a leanSPHINCS frame tx" scenario=frametx-lean to=0x9004bdbC8D9d78220188bcB426e860c90bFF26BC tx=0x4a94ae0c1497e3375a3de1caf3e83deb03fd712ad9bb398b2265ec146e10819e value=193088129377228812
+time="2026-12-14T20:03:51+01:00" level=info msg="returned the balance of 1 of 1 accounts to their owner wallets" scenario=frametx-lean

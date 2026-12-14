@@ -1,0 +1,161 @@
+diff --git a/cmd/leanpk/main.go b/cmd/leanpk/main.go
+new file mode 100644
+index 0000000..9e9cf91
+--- /dev/null
++++ b/cmd/leanpk/main.go
+@@ -0,0 +1,38 @@
++// leanpk prints the leanSPHINCS public key and keccak256(pk) for a 32-byte seed file.
++// Local helper for the ERC-8441 x hegota-devnet-0 lifecycle demo.
++package main
++
++import (
++	"encoding/hex"
++	"fmt"
++	"os"
++	"strings"
++
++	"github.com/ethereum/go-ethereum/crypto"
++	"github.com/ethpandaops/spamoor/txtypes/leansphincs"
++)
++
++func main() {
++	if len(os.Args) != 2 {
++		fmt.Fprintln(os.Stderr, "usage: leanpk <seed-file>")
++		os.Exit(2)
++	}
++
++	raw, err := os.ReadFile(os.Args[1])
++	if err != nil {
++		panic(err)
++	}
++
++	seed, err := hex.DecodeString(strings.TrimPrefix(strings.TrimSpace(string(raw)), "0x"))
++	if err != nil {
++		panic(err)
++	}
++
++	key, err := leansphincs.NewKey(seed)
++	if err != nil {
++		panic(err)
++	}
++
++	pk := key.PublicKey()
++	fmt.Printf("{\"pk\":\"0x%x\",\"keccakPk\":\"%s\"}\n", pk[:], crypto.Keccak256Hash(pk[:]).Hex())
++}
+diff --git a/scenarios/frametx-lean/account.go b/scenarios/frametx-lean/account.go
+index 906b401..fd13985 100644
+--- a/scenarios/frametx-lean/account.go
++++ b/scenarios/frametx-lean/account.go
+@@ -4,8 +4,11 @@ import (
+ 	"bytes"
+ 	"context"
+ 	"crypto/ecdsa"
++	"encoding/hex"
+ 	"fmt"
+ 	"math/big"
++	"os"
++	"strings"
+ 	"sync"
+ 	"time"
+ 
+@@ -91,6 +94,20 @@ func (a *account) publicKey() common.Hash {
+ func (a *account) deriveKey() error {
+ 	seed := crypto.Keccak256(keySeedDomain, crypto.FromECDSA(a.owner.GetPrivateKey()))
+ 
++	// local patch: take the leanSPHINCS seed from a file (32 bytes hex), e.g. derived by the
++	// ERC-8441 recipient from the stealth key, instead of deriving it from the owner wallet
++	if sf := os.Getenv("LEAN_SEED_FILE"); sf != "" {
++		raw, rerr := os.ReadFile(sf)
++		if rerr != nil {
++			return rerr
++		}
++
++		seed, rerr = hex.DecodeString(strings.TrimPrefix(strings.TrimSpace(string(raw)), "0x"))
++		if rerr != nil {
++			return fmt.Errorf("lean seed: %w", rerr)
++		}
++	}
++
+ 	key, err := leansphincs.NewKey(seed)
+ 	if err != nil {
+ 		return err
+@@ -178,6 +195,19 @@ func (a *account) migrate(ctx context.Context, s *Scenario, client *spamoor.Clie
+ 		return nil, fmt.Errorf("derive the EOA to migrate: %w", err)
+ 	}
+ 
++	// local patch: migrate a given EOA (an ERC-8441 stealth address) instead of the derived one
++	if kf := os.Getenv("MIGRANT_KEY_FILE"); kf != "" {
++		raw, rerr := os.ReadFile(kf)
++		if rerr != nil {
++			return nil, rerr
++		}
++
++		eoaKey, err = crypto.HexToECDSA(strings.TrimPrefix(strings.TrimSpace(string(raw)), "0x"))
++		if err != nil {
++			return nil, fmt.Errorf("migrant key: %w", err)
++		}
++	}
++
+ 	a.address = crypto.PubkeyToAddress(eoaKey.PublicKey)
+ 
+ 	code, err := client.GetCodeAt(ctx, a.address)
+@@ -257,7 +287,7 @@ func (a *account) migrate(ctx context.Context, s *Scenario, client *spamoor.Clie
+ 		return nil, err
+ 	}
+ 
+-	a.logger.WithField("account", a.address.Hex()).Info("migrated EOA to a post-quantum account")
++	a.logger.WithField("account", a.address.Hex()).WithField("tx", tx.Hash().Hex()).Info("migrated EOA to a post-quantum account")
+ 
+ 	return eoaKey, nil
+ }
+diff --git a/scenarios/frametx-lean/frametx_lean.go b/scenarios/frametx-lean/frametx_lean.go
+index c648ce1..db16be3 100644
+--- a/scenarios/frametx-lean/frametx_lean.go
++++ b/scenarios/frametx-lean/frametx_lean.go
+@@ -6,6 +6,7 @@ import (
+ 	"crypto/sha256"
+ 	"fmt"
+ 	"math/big"
++	"os"
+ 	"runtime"
+ 	"strings"
+ 	"sync"
+@@ -802,10 +803,16 @@ func (s *Scenario) sweepAccount(ctx context.Context, idx int, acct *account) (bo
+ 	}
+ 
+ 	owner := acct.owner.GetAddress()
++	// local patch: sweep to a recipient-chosen address instead of the owner wallet
++	if to := os.Getenv("SWEEP_TO"); to != "" {
++		owner = common.HexToAddress(to)
++	}
++
+ 	frames := func(value *uint256.Int) []*txtypes.Frame {
+ 		return []*txtypes.Frame{
+ 			txtypes.SelfVerifyFrame(txtypes.FrameLimits{Execution: s.options.VerifyGas}),
+-			txtypes.UserOpFrame(&owner, value, nil, txtypes.FrameLimits{Execution: s.options.UserOpGas}),
++			// local patch: give the sweep frame the --state-gas budget, so it can create a fresh sink account
++			txtypes.UserOpFrame(&owner, value, nil, txtypes.FrameLimits{Execution: s.options.UserOpGas, State: s.options.StateGas}),
+ 		}
+ 	}
+ 
+@@ -843,10 +850,19 @@ func (s *Scenario) sweepAccount(ctx context.Context, idx int, acct *account) (bo
+ 		return false, err
+ 	}
+ 
+-	if receipt == nil || receipt.Status != txtypes.ReceiptStatusSuccessful {
++	// local patch: the consensus frame receipt has no transaction-level status (EIP-8141), so
++	// judge the sweep by its frame statuses when the node reports a top-level status anyway
++	ok = receipt != nil && receipt.Status == txtypes.ReceiptStatusSuccessful
++	if receipt != nil && receipt.FrameExtra() != nil {
++		ok = receipt.FrameExtra().DerivedStatus() == txtypes.ReceiptStatusSuccessful
++	}
++
++	if !ok {
+ 		return false, fmt.Errorf("sweep transaction %s failed", tx.Hash().Hex())
+ 	}
+ 
++	s.logger.WithField("tx", tx.Hash().Hex()).WithField("to", owner.Hex()).WithField("value", value.String()).Info("swept account with a leanSPHINCS frame tx")
++
+ 	return true, nil
+ }
+ 

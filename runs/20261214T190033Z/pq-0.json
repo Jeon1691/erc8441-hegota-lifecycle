@@ -1,0 +1,11 @@
+{
+  "migrationTx": "0x85d5f0fd03d8121f130fd08b22b2de6467d0e2326a63710a04f684f39953051f",
+  "frameTxs": [
+    "0x0e1953de704d025c51ddae18ce9b8cd4d3d7ee96368d3140e941c07725a4d262"
+  ],
+  "sweepTx": "0xf8f6bd078283af259f0e0602044e06b81b53d0bcc944fc4a873da8d33f4aff80",
+  "template": "0xfE06cB4E97161D546c800b9e1bF006709d041A7D",
+  "leanpk": {
+    "keccakPk": "0x9c41e9d08ee1c3e3873a4aebdd61504ac9aa827bebcf443e9cd49a2dec8a7a45"
+  }
+}

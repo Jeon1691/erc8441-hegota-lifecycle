@@ -1,0 +1,4 @@
+[  41.7s] addr 0: code ok, key binding ok, ecdsa rejected, sink 0.193088129735110648 ETH
+[  83.3s] addr 1: code ok, key binding ok, ecdsa rejected, sink 0.193088130987967668 ETH
+[ 124.7s] addr 2: code ok, key binding ok, ecdsa rejected, sink 0.193088129377228812 ETH
+[ 124.7s] wrote runs/20261214T190033Z/report.md, all checks PASS

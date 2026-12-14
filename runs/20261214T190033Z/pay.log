@@ -1,0 +1,14 @@
+[   0.7s] scheme 3 meta-address 1250 bytes, discovery=hybrid, spendingPostQuantum=false
+[  17.3s] register         gas    539007  0xf1e5e83fd7eb7db2739082961c6014d601d754759eeec00b70b45ed0c37c2c60
+[  17.4s] sender read the meta-address from ERC-6538
+[  27.7s] pay-0            gas    204600  0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277
+[  41.1s] announce-0       gas    105368  0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c
+[  51.2s] pay-1            gas    204600  0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a
+[  64.9s] announce-1       gas    105368  0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7
+[  75.0s] pay-2            gas    204600  0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796
+[  88.2s] announce-2       gas    105368  0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14
+[  88.6s] scanned 3 announcements in blocks 2297..2301, matched 3
+[  88.6s] addr 0 0xbcfFcD8Cfd3C38f7C39d189A5e66926366316502: stealth key and leanSPHINCS seed derived (not printed)
+[  88.6s] addr 1 0xbb20bE4C00277cBa8c30A957E36f8E7f5fecF8BE: stealth key and leanSPHINCS seed derived (not printed)
+[  88.7s] addr 2 0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03: stealth key and leanSPHINCS seed derived (not printed)
+[  88.7s] wrote runs/20261214T190033Z/pay.json

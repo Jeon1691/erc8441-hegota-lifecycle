@@ -1,0 +1,115 @@
+{
+  "runId": "20261214T190033Z",
+  "chainId": 705632405,
+  "rpc": "https://rpc.hegota-devnet-0.ethpandaops.io",
+  "scheme": 3,
+  "discovery": "hybrid",
+  "leanSeedDomain": "ERC-8441/scheme-3/stealth-leanSPHINCS-seed/v1",
+  "registrant": "0x0CcC0A3F7ec8b9bf36068d73Ab33732059266b95",
+  "sender": "0x9e8329aD4868AC4405A260629f0F29FCf350aAc6",
+  "amountWei": "200000000000000000",
+  "announcementsScanned": 3,
+  "matched": 3,
+  "addresses": [
+    {
+      "index": 0,
+      "stealthAddress": "0xbcfFcD8Cfd3C38f7C39d189A5e66926366316502",
+      "pay": "0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277",
+      "announce": "0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c",
+      "sink": "0xE3B10c4Cdd5E021bAa92787D0EFb1683C7724B44"
+    },
+    {
+      "index": 1,
+      "stealthAddress": "0xbb20bE4C00277cBa8c30A957E36f8E7f5fecF8BE",
+      "pay": "0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a",
+      "announce": "0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7",
+      "sink": "0x4d39B6655eF0090e5299C4C40eC76BC6DcF6Fdc6"
+    },
+    {
+      "index": 2,
+      "stealthAddress": "0xF174fAb890BA1b9E71E939C7dD8B3206A5aB5f03",
+      "pay": "0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796",
+      "announce": "0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14",
+      "sink": "0x9004bdbC8D9d78220188bcB426e860c90bFF26BC"
+    }
+  ],
+  "steps": [
+    {
+      "id": "register",
+      "actor": "recipient",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0xf1e5e83fd7eb7db2739082961c6014d601d754759eeec00b70b45ed0c37c2c60",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xf1e5e83fd7eb7db2739082961c6014d601d754759eeec00b70b45ed0c37c2c60",
+      "type": "eip1559",
+      "gasUsed": 539007,
+      "block": 2295,
+      "note": "ERC-6538 registerKeys(3, meta-address)"
+    },
+    {
+      "id": "pay-0",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x6cf7921b52778025430b21ec93ed7b5e87375b2854a00a566efabc5f7af9e277",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2296,
+      "note": "ETH to fresh stealth address 0"
+    },
+    {
+      "id": "announce-0",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x0c290e427cc0a46ad6ebeb472cd8edef490df8fdb9acd725b9b547f88fbffb8c",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2297,
+      "note": "ERC-5564 announce(3, ...)"
+    },
+    {
+      "id": "pay-1",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0xb06e7b65aa3e8e9579955d484d09fb0efc7d005dcf1afb1861ea45dfbeb0fc0a",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2298,
+      "note": "ETH to fresh stealth address 1"
+    },
+    {
+      "id": "announce-1",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x4ab1f922253b4f4db7ff18af0dff61a31f856f5f36764de4a7d9ec893ab2a7a7",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2299,
+      "note": "ERC-5564 announce(3, ...)"
+    },
+    {
+      "id": "pay-2",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x4fd97ffe421eb739db69500e26121aa793741952a1b2e1ef7c9cbb2f41e33796",
+      "type": "eip1559",
+      "gasUsed": 204600,
+      "block": 2300,
+      "note": "ETH to fresh stealth address 2"
+    },
+    {
+      "id": "announce-2",
+      "actor": "sender",
+      "auth": "secp256k1 (ECDSA)",
+      "tx": "0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14",
+      "link": "https://dora.hegota-devnet-0.ethpandaops.io/tx/0x72feeacb81447a5963a4d44ecd784dd473393b117642d0f4924c4edd40ceee14",
+      "type": "eip1559",
+      "gasUsed": 105368,
+      "block": 2301,
+      "note": "ERC-5564 announce(3, ...)"
+    }
+  ]
+}
