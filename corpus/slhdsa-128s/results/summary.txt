@@ -1,0 +1,37 @@
+sends: 152  csv rows: 152
+
+prefix budget 100000: sends 38, rejected by the proxy 37, hash returned ['valid-k1-m7'], included on chain 0
+  (proxy top level only): 23 x frame validation trace violation: out of gas in nested call (validation code executed); 14 x Frame transaction validation-prefix simulation failed: validation prefix frame reverted
+
+prefix budget 300000: sends 38, rejected by the proxy 38, hash returned none, included on chain 0
+  (proxy top level only): 11 x `eth_sendRawTransaction` raised an exception
+  besu: 27 x Frame transaction violates the transaction pool policy (the verifier of proof frame 1 is not a proto
+  erigon: 27 x INVALID: rejected: rlp parse transaction: frame validation exceeds gas limit
+  ethrex: 27 x Frame transaction proof frames exceed MAX_VERIFY_GAS
+  geth: 27 x frame validation prefix exceeds gas limit
+  nethermind: 27 x frame transaction validation prefix exceeds the node verification budget
+  nimbus-eth1: 27 x `eth_sendRawTransaction` raised an exception [txErrorVerifyGasExceeded]
+  reth: 27 x EIP-8141 public mempool policy: verification gas budget exceeded
+  upstream node names per client: {'besu': 3, 'erigon': 3, 'ethrex': 3, 'geth': 5, 'nethermind': 3, 'nimbus-eth1': 3, 'reth': 3}
+
+prefix budget 1043100: sends 38, rejected by the proxy 38, hash returned none, included on chain 0
+  (proxy top level only): 11 x `eth_sendRawTransaction` raised an exception
+  besu: 27 x Frame transaction violates the transaction pool policy (the verifier of proof frame 1 is not a proto
+  erigon: 27 x INVALID: rejected: rlp parse transaction: frame validation exceeds gas limit
+  ethrex: 27 x Frame transaction proof frames exceed MAX_VERIFY_GAS
+  geth: 27 x frame validation prefix exceeds gas limit
+  nethermind: 27 x frame transaction validation prefix exceeds the node verification budget
+  nimbus-eth1: 27 x `eth_sendRawTransaction` raised an exception [txErrorVerifyGasExceeded]
+  reth: 27 x EIP-8141 public mempool policy: verification gas budget exceeded
+  upstream node names per client: {'besu': 3, 'erigon': 3, 'ethrex': 3, 'geth': 5, 'nethermind': 3, 'nimbus-eth1': 3, 'reth': 3}
+
+prefix budget 2000000: sends 38, rejected by the proxy 38, hash returned none, included on chain 0
+  (proxy top level only): 11 x `eth_sendRawTransaction` raised an exception
+  besu: 27 x Frame transaction violates the transaction pool policy (the verifier of proof frame 1 is not a proto
+  erigon: 27 x INVALID: rejected: rlp parse transaction: frame validation exceeds gas limit
+  ethrex: 27 x Frame transaction proof frames exceed MAX_VERIFY_GAS
+  geth: 27 x frame validation prefix exceeds gas limit
+  nethermind: 27 x frame transaction validation prefix exceeds the node verification budget
+  nimbus-eth1: 27 x `eth_sendRawTransaction` raised an exception [txErrorVerifyGasExceeded]
+  reth: 27 x EIP-8141 public mempool policy: verification gas budget exceeded
+  upstream node names per client: {'besu': 3, 'erigon': 3, 'ethrex': 3, 'geth': 5, 'nethermind': 3, 'nimbus-eth1': 3, 'reth': 3}
