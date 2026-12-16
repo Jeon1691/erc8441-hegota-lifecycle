@@ -58,7 +58,7 @@ Client rejection text at 300,000 and above:
 | besu | Frame transaction violates the transaction pool policy (the verifier of proof frame 1 is not a protocol verifier) |
 | nimbus-eth1 | eth_sendRawTransaction raised an exception, data txErrorVerifyGasExceeded |
 
-So no SLH-DSA frame transaction of this corpus entered the public mempool or a block, at any budget up to 2,000,000.
+So none of the 152 was included on chain: no SLH-DSA frame transaction of this corpus entered the public mempool or a block, at any budget up to 2,000,000.
 
 ## Reproduce the sends (optional, devnet only)
 

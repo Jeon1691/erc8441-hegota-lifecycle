@@ -64,6 +64,10 @@ Examples: migration https://dora.hegota-devnet-0.ethpandaops.io/tx/0x85d5f0fd03d
 - **ECDSA after migration.** Upstreams answered a stealth-key-signed transfer with `sender not an eoa`, `sender is not an EOA` or `Sender account not authorized to send transactions`. Once the RPC returned a hash instead; that tx never showed up by hash and the nonce stayed unchanged, and a later resubmit got `txErrorReplacementGasTooLow` from one upstream, which suggests that one node kept it in its local pool. The verifier therefore counts ECDSA as blocked only when the tx is not found and the nonce did not move.
 - A plain ETH transfer to a fresh address used 204,600 gas on this devnet (observed from receipts, not explained here).
 
+## SLH-DSA-SHA2-128s corpus and txpool test
+
+[corpus/slhdsa-128s](corpus/slhdsa-128s) holds 38 SLH-DSA-SHA2-128s cases (32 valid, 6 negative), a cross-check with `@noble/post-quantum` 0.8.0 that agrees on 38 of 38, and the recorded results of sending them as contract-verified EIP-8141 proof frames to the public hegota-devnet-0 RPC on 15 December 2026: 38 cases at 4 validation prefix budgets, 152 sends, and none of the 152 was included on chain. All signed transactions, raw RPC answers and a tx hash per send are included, with offline scripts to recompute the summary.
+
 ## Scope and honesty
 
 - Discovery in scheme 3 is hybrid (ML-KEM-768 + secp256k1). Scheme 3 itself spends with secp256k1.
